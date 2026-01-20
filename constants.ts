@@ -1,0 +1,61 @@
+
+import { Country } from './types';
+
+export const COUNTRIES: Country[] = [
+  { name: 'អាហ្វហ្គានីស្ថាន', code: 'af', capital: 'កាប៊ុល', currency: 'អាហ្វហ្គានី', region: 'Asia', emoji: '🇦🇫' },
+  { name: 'អាល់បានី', code: 'al', capital: 'ទីរ៉ាណា', currency: 'លីក', region: 'Europe', emoji: '🇦🇱' },
+  { name: 'អាល់ហ្សេរី', code: 'dz', capital: 'អាល់ហ្សេ', currency: 'ឌីណារ', region: 'Africa', emoji: '🇩🇿' },
+  { name: 'អាហ្សង់ទីន', code: 'ar', capital: 'ប៊ុយណូស៊ែរ', currency: 'ប៉េសូ', region: 'Americas', emoji: '🇦🇷' },
+  { name: 'អូស្ត្រាលី', code: 'au', capital: 'កង់បេរ៉ា', currency: 'ដុល្លារ', region: 'Oceania', emoji: '🇦🇺' },
+  { name: 'អូទ្រីស', code: 'at', capital: 'វីយែន', currency: 'អឺរ៉ូ', region: 'Europe', emoji: '🇦🇹' },
+  { name: 'ប៊ែលហ្សិក', code: 'be', capital: 'ព្រុចសែល', currency: 'អឺរ៉ូ', region: 'Europe', emoji: '🇧🇪' },
+  { name: 'ប្រេស៊ីល', code: 'br', capital: 'ប្រេស៊ីលីយ៉ា', currency: 'រៀល', region: 'Americas', emoji: '🇧🇷' },
+  { name: 'កាណាដា', code: 'ca', capital: 'អូតាវ៉ា', currency: 'ដុល្លារ', region: 'Americas', emoji: '🇨🇦' },
+  { name: 'ចិន', code: 'cn', capital: 'ប៉េកាំង', currency: 'យន់', region: 'Asia', emoji: '🇨🇳' },
+  { name: 'កូឡុំប៊ី', code: 'co', capital: 'បូហ្គោតា', currency: 'ប៉េសូ', region: 'Americas', emoji: '🇨🇴' },
+  { name: 'ដាណឺម៉ាក', code: 'dk', capital: 'កូប៉ិនហាក', currency: 'ក្រូន', region: 'Europe', emoji: '🇩🇰' },
+  { name: 'អេស៊ីប', code: 'eg', capital: 'គែរ', currency: 'ផោន', region: 'Africa', emoji: '🇪🇬' },
+  { name: 'ហ្វាំងឡង់', code: 'fi', capital: 'ហែលស៊ីនគី', currency: 'អឺរ៉ូ', region: 'Europe', emoji: '🇫🇮' },
+  { name: 'បារាំង', code: 'fr', capital: 'ប៉ារីស', currency: 'អឺរ៉ូ', region: 'Europe', emoji: '🇫🇷' },
+  { name: 'អាល្លឺម៉ង់', code: 'de', capital: 'ប៊ែរឡាំង', currency: 'អឺរ៉ូ', region: 'Europe', emoji: '🇩🇪' },
+  { name: 'ក្រិក', code: 'gr', capital: 'អាថែន', currency: 'អឺរ៉ូ', region: 'Europe', emoji: '🇬🇷' },
+  { name: 'ឥណ្ឌា', code: 'in', capital: 'ញូវដេលី', currency: 'រូប៊ី', region: 'Asia', emoji: '🇮🇳' },
+  { name: 'ឥណ្ឌូនេស៊ី', code: 'id', capital: 'ហ្សាកាតា', currency: 'រូប៊ីយ៉ា', region: 'Asia', emoji: '🇮🇩' },
+  { name: 'អ៊ីតាលី', code: 'it', capital: 'រ៉ូម', currency: 'អឺរ៉ូ', region: 'Europe', emoji: '🇮🇹' },
+  { name: 'ជប៉ុន', code: 'jp', capital: 'តូក្យូ', currency: 'យ៉េន', region: 'Asia', emoji: '🇯🇵' },
+  { name: 'កេនយ៉ា', code: 'ke', capital: 'ណៃរ៉ូប៊ី', currency: 'ស៊ីលីង', region: 'Africa', emoji: '🇰🇪' },
+  { name: 'ម៉ិកស៊ិក', code: 'mx', capital: 'ម៉ិកស៊ិកូស៊ីធី', currency: 'ប៉េសូ', region: 'Americas', emoji: '🇲🇽' },
+  { name: 'ហូឡង់', code: 'nl', capital: 'អាមស្ទែដាំ', currency: 'អឺរ៉ូ', region: 'Europe', emoji: '🇳🇱' },
+  { name: 'នូវែលសេឡង់', code: 'nz', capital: 'វែលីងតោន', currency: 'ដុល្លារ', region: 'Oceania', emoji: '🇳🇿' },
+  { name: 'នីហ្សេរីយ៉ា', code: 'ng', capital: 'អាប៊ូហ្សា', currency: 'ណៃរ៉ា', region: 'Africa', emoji: '🇳🇬' },
+  { name: 'ន័រវែស', code: 'no', capital: 'អូស្លូ', currency: 'ក្រូន', region: 'Europe', emoji: '🇳🇴' },
+  { name: 'ប៉ាគីស្ថាន', code: 'pk', capital: 'អ៊ីស្លាម៉ាបាត', currency: 'រូប៊ី', region: 'Asia', emoji: '🇵🇰' },
+  { name: 'ប៉េរូ', code: 'pe', capital: 'លីម៉ា', currency: 'សូល', region: 'Americas', emoji: '🇵🇪' },
+  { name: 'ហ្វ៊ីលីពីន', code: 'ph', capital: 'ម៉ានីល', currency: 'ប៉េសូ', region: 'Asia', emoji: '🇵🇭' },
+  { name: 'ប៉ូឡូញ', code: 'pl', capital: 'វ៉ាសូវី', currency: 'ហ្ស្លូទី', region: 'Europe', emoji: '🇵🇱' },
+  { name: 'ព័រទុយហ្គាល់', code: 'pt', capital: 'លីសបោន', currency: 'អឺរ៉ូ', region: 'Europe', emoji: '🇵🇹' },
+  { name: 'រុស្ស៊ី', code: 'ru', capital: 'ម៉ូស្គូ', currency: 'រូប', region: 'Europe', emoji: '🇷🇺' },
+  { name: 'អារ៉ាប៊ីសាអូឌីត', code: 'sa', capital: 'រីយ៉ាត', currency: 'រីយ៉ាល់', region: 'Asia', emoji: '🇸🇦' },
+  { name: 'អាហ្វ្រិកខាងត្បូង', code: 'za', capital: 'ព្រីតូរីយ៉ា', currency: 'រ៉ង់', region: 'Africa', emoji: '🇿🇦' },
+  { name: 'កូរ៉េខាងត្បូង', code: 'kr', capital: 'សេអ៊ូល', currency: 'វ៉ុន', region: 'Asia', emoji: '🇰🇷' },
+  { name: 'អេស្ប៉ាញ', code: 'es', capital: 'ម៉ាឌ្រីត', currency: 'អឺរ៉ូ', region: 'Europe', emoji: '🇪🇸' },
+  { name: 'ស៊ុយអែត', code: 'se', capital: 'ស្តុកខុល', currency: 'ក្រូណា', region: 'Europe', emoji: '🇸🇪' },
+  { name: 'ស្វីស', code: 'ch', capital: 'ប៊ែន', currency: 'ហ្វ្រង់', region: 'Europe', emoji: '🇨🇭' },
+  { name: 'ថៃ', code: 'th', capital: 'បាងកក', currency: 'បាត', region: 'Asia', emoji: '🇹🇭' },
+  { name: 'តួកគី', code: 'tr', capital: 'អង់ការ៉ា', currency: 'លីរ៉ា', region: 'Asia', emoji: '🇹🇷' },
+  { name: 'អ៊ុយក្រែន', code: 'ua', capital: 'គៀវ', currency: 'ហ៊ីវនីយ៉ា', region: 'Europe', emoji: '🇺🇦' },
+  { name: 'ចក្រភពអង់គ្លេស', code: 'gb', capital: 'ឡុងដ៍', currency: 'ផោន', region: 'Europe', emoji: '🇬🇧' },
+  { name: 'សហរដ្ឋអាមេរិក', code: 'us', capital: 'វ៉ាស៊ីនតោនឌីស៊ី', currency: 'ដុល្លារ', region: 'Americas', emoji: '🇺🇸' },
+  { name: 'វៀតណាម', code: 'vn', capital: 'ហាណូយ', currency: 'ដុង', region: 'Asia', emoji: '🇻🇳' },
+];
+
+export const REGIONS = ['ទាំងអស់', 'អាហ្វ្រិក', 'អាមេរិក', 'អាស៊ី', 'អឺរ៉ុប', 'អូសេអានី'];
+
+export const REGION_MAPPING: Record<string, string> = {
+  'All': 'ទាំងអស់',
+  'Africa': 'អាហ្វ្រិក',
+  'Americas': 'អាមេរិក',
+  'Asia': 'អាស៊ី',
+  'Europe': 'អឺរ៉ុប',
+  'Oceania': 'អូសេអានី'
+};
